@@ -1,0 +1,8 @@
+{
+  "J_ECH_EWZ": 0.31034482758620685,
+  "J_ECH_IVV": 0.48275862068965514,
+  "J_EWZ_IVV": 0.4838709677419355,
+  "hypothesis_ECH_EWZ_closer_than_ECH_IVV": true,
+  "hypothesis_ECH_EWZ_closer_than_EWZ_IVV": true,
+  "hypothesis_confirmed": true
+}

@@ -1,0 +1,70 @@
+{
+  "all_three": [
+    "AMATe_LR_8_21_2",
+    "AMATe_SR_8_21_2",
+    "AOBV_LR_2",
+    "AOBV_SR_2",
+    "AROOND_14",
+    "AROONU_14",
+    "BBP_5_2.0_2.0",
+    "BOP",
+    "CDL_DOJI_10_0.1",
+    "CDL_INSIDE",
+    "DEC_1",
+    "INC_1",
+    "PVR",
+    "SQZPRO_ON_WIDE"
+  ],
+  "n_all_three": 14,
+  "ECH_EWZ_common": [
+    "AMATe_LR_8_21_2",
+    "AMATe_SR_8_21_2",
+    "AOBV_LR_2",
+    "AOBV_SR_2",
+    "AROOND_14",
+    "AROONOSC_14",
+    "AROONU_14",
+    "BBP_5_2.0_2.0",
+    "BOP",
+    "CDL_DOJI_10_0.1",
+    "CDL_INSIDE",
+    "CHDLREXTd_22_22_14_2.0",
+    "DEC_1",
+    "EBSW_40_10",
+    "INC_1",
+    "PVR",
+    "SMCtf_14_50_20_5",
+    "SQZPRO_OFF",
+    "SQZPRO_ON_WIDE",
+    "STCstoch_10_12_26_0.5"
+  ],
+  "ECH_EWZ_only": [
+    "AROONOSC_14",
+    "CHDLREXTd_22_22_14_2.0",
+    "EBSW_40_10",
+    "SMCtf_14_50_20_5",
+    "SQZPRO_OFF",
+    "STCstoch_10_12_26_0.5"
+  ],
+  "n_ECH_EWZ_common": 20,
+  "n_ECH_EWZ_only": 6,
+  "unique_ECH": [
+    "AD",
+    "CKSPl_10_3_20"
+  ],
+  "n_unique_ECH": 2,
+  "unique_EWZ": [
+    "J_9_3",
+    "PSARr_0.02_0.2",
+    "SMCbp_14_50_20_5",
+    "SQZPRO_ON_NORMAL"
+  ],
+  "n_unique_EWZ": 4,
+  "unique_IVV": [
+    "BBB_5_2.0_2.0",
+    "ER_10",
+    "EXHC_UPa",
+    "PSARaf_0.02_0.2"
+  ],
+  "n_unique_IVV": 4
+}

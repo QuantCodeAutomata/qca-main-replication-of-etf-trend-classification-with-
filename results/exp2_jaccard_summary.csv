@@ -1,0 +1,4 @@
+pair,n_A,n_B,n_intersection,n_union,jaccard_distance,jaccard_similarity
+ECH-EWZ,23,26,20,29,0.3103,0.6897
+ECH-IVV,23,21,15,29,0.4828,0.5172
+EWZ-IVV,26,21,16,31,0.4839,0.5161
